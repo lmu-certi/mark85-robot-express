@@ -1,0 +1,62 @@
+{
+    "create": {
+        "user": {
+            "name": "Steve Jobs",
+            "email": "jobs@apple.com",
+            "password": "job123"
+
+        },
+        "task": {
+            "name": "Criar uma nova versão do Ipod",
+            "tags": ["ios", "music", "ipod"]
+        }
+    },
+        "duplicate": {
+        "user": {
+            "name": "Isabela Tavares",
+            "email": "isa@email.com",
+            "password": "tav123"
+
+        },
+        "task": {
+            "name": "Recrutar novos meta humanos",
+            "tags": []
+        }
+    },
+        "tags_limit": {
+        "user": {
+            "name": "Ellen Pompeo",
+            "email": "grays@anatomy.com",
+            "password": "ellen123"
+
+        },
+        "task": {
+            "name": "Estudar CTFL",
+            "tags": ["testes", "automatizar", "Brasil", "bstqb"]
+        }
+    },
+            "done": {
+        "user": {
+            "name": "Spider Man",
+            "email": "spider@man.com",
+            "password": "man123"
+
+        },
+        "task": {
+            "name": "Construir uma nova IA",
+            "tags": ["chatgpt", "gemini", "copilot"]
+        }
+    },
+                "delete": {
+        "user": {
+            "name": "Dora Aventureira",
+            "email": "dorar@desenho.com",
+            "password": "dora123"
+
+        },
+        "task": {
+            "name": "Demolir casa alheia",
+            "tags": ["chão", "trator"]
+        }
+    }
+}

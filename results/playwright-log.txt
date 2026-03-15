@@ -1,0 +1,89 @@
+{"level":30,"time":"2026-03-13T11:56:59.250Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Listening on 127.0.0.1:53153"}
+{"level":30,"time":"2026-03-13T11:56:59.334Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-03-13T11:56:59.508Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Adding browser to stack: chromium, version: 145.0.7632.6"}
+{"level":30,"time":"2026-03-13T11:56:59.508Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-03-13T11:56:59.509Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-03-13T11:56:59.517Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-13T11:56:59.518Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@c62a3d76c8bae42ccfc8b3967930fba8\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=0cebc58c-979a-4fbb-ac3a-86082ee5a690\"}"}
+{"level":30,"time":"2026-03-13T11:56:59.533Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Setting default timeout for context context=0e136a46-d1e1-4ca9-8d33-436ca37d0420 to 10000"}
+{"level":30,"time":"2026-03-13T11:56:59.534Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Changed active context: context=0e136a46-d1e1-4ca9-8d33-436ca37d0420"}
+{"level":30,"time":"2026-03-13T11:56:59.645Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-13T11:56:59.645Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Changed active page"}
+{"level":30,"time":"2026-03-13T11:57:00.329Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method newPage"}
+{"level":30,"time":"2026-03-13T11:57:01.049Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T11:57:01.049Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Strict mode is enabled, find Locator with css=input[placeholder$=mail] in page."}
+{"level":30,"time":"2026-03-13T11:57:01.204Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T11:57:01.213Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T11:57:01.214Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Strict mode is enabled, find Locator with css=input[placeholder=Senha] in page."}
+{"level":30,"time":"2026-03-13T11:57:01.238Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T11:57:01.248Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-13T11:57:01.249Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Strict mode is enabled, find Locator with css=button >> text=Entrar in page."}
+{"level":30,"time":"2026-03-13T11:57:01.574Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method click"}
+{"level":30,"time":"2026-03-13T11:57:01.584Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-13T11:57:01.584Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Strict mode is enabled, find Locator with css=header .right small in page."}
+{"level":30,"time":"2026-03-13T11:57:01.679Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-13T11:57:01.686Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method getText"}
+{"level":30,"time":"2026-03-13T11:57:01.686Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Strict mode is enabled, find Locator with css=header .right small in page."}
+{"level":30,"time":"2026-03-13T11:57:01.723Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Retrieved text for element css=header .right small containing Olá, Ellen"}
+{"level":30,"time":"2026-03-13T11:57:01.723Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method getText"}
+{"level":30,"time":"2026-03-13T11:57:01.729Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-13T11:57:01.730Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Strict mode is enabled, find Locator with .button-add in page."}
+{"level":30,"time":"2026-03-13T11:57:02.461Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method click"}
+{"level":30,"time":"2026-03-13T11:57:02.468Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T11:57:02.468Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Strict mode is enabled, find Locator with css=input[placeholder$=tarefa] in page."}
+{"level":30,"time":"2026-03-13T11:57:02.476Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T11:57:02.484Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T11:57:02.484Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Strict mode is enabled, find Locator with css=input[name=tags] in page."}
+{"level":30,"time":"2026-03-13T11:57:02.498Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T11:57:03.504Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method press"}
+{"level":30,"time":"2026-03-13T11:57:03.504Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Strict mode is enabled, find Locator with css=input[name=tags] in page."}
+{"level":30,"time":"2026-03-13T11:57:03.516Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method press"}
+{"level":30,"time":"2026-03-13T11:57:03.521Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T11:57:03.521Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Strict mode is enabled, find Locator with css=input[name=tags] in page."}
+{"level":30,"time":"2026-03-13T11:57:03.529Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T11:57:04.534Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method press"}
+{"level":30,"time":"2026-03-13T11:57:04.534Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Strict mode is enabled, find Locator with css=input[name=tags] in page."}
+{"level":30,"time":"2026-03-13T11:57:04.544Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method press"}
+{"level":30,"time":"2026-03-13T11:57:04.548Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T11:57:04.548Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Strict mode is enabled, find Locator with css=input[name=tags] in page."}
+{"level":30,"time":"2026-03-13T11:57:04.561Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T11:57:05.565Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method press"}
+{"level":30,"time":"2026-03-13T11:57:05.565Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Strict mode is enabled, find Locator with css=input[name=tags] in page."}
+{"level":30,"time":"2026-03-13T11:57:05.577Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method press"}
+{"level":30,"time":"2026-03-13T11:57:05.580Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-13T11:57:05.580Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Strict mode is enabled, find Locator with css=input[name=tags] in page."}
+{"level":30,"time":"2026-03-13T11:57:05.592Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-13T11:57:06.597Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method press"}
+{"level":30,"time":"2026-03-13T11:57:06.597Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Strict mode is enabled, find Locator with css=input[name=tags] in page."}
+{"level":30,"time":"2026-03-13T11:57:06.604Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method press"}
+{"level":30,"time":"2026-03-13T11:57:06.608Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-13T11:57:06.608Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Strict mode is enabled, find Locator with css=button >> text=Cadastrar in page."}
+{"level":30,"time":"2026-03-13T11:57:06.651Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method click"}
+{"level":30,"time":"2026-03-13T11:57:06.657Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-03-13T11:57:06.657Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Strict mode is enabled, find Locator with css=.notice p in page."}
+{"level":30,"time":"2026-03-13T11:57:06.667Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-03-13T11:57:06.672Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method getText"}
+{"level":30,"time":"2026-03-13T11:57:06.672Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Strict mode is enabled, find Locator with css=.notice p in page."}
+{"level":30,"time":"2026-03-13T11:57:06.687Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Retrieved text for element css=.notice p containing Oops! Limite de tags atingido."}
+{"level":30,"time":"2026-03-13T11:57:06.687Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method getText"}
+{"level":30,"time":"2026-03-13T11:57:11.706Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-03-13T11:57:11.706Z","pid":1339622,"hostname":"CDM-14182.certi.org","Take screenshot with options: ":{"path":"/home/lmu/Documentos/QAx/projects/mark85-robot-express/results/browser/screenshot/robotframework-browser-screenshot-1.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-03-13T11:57:12.017Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-03-13T11:57:12.034Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T11:57:12.037Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T11:57:12.039Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T11:57:12.041Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T11:57:12.042Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T11:57:12.044Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T11:57:12.047Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T11:57:12.048Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T11:57:12.051Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Changed active context: context=0e136a46-d1e1-4ca9-8d33-436ca37d0420"}
+{"level":30,"time":"2026-03-13T11:57:12.051Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Changing current active page: page=cdfb9460-0116-4428-8115-a6b39297bb66"}
+{"level":30,"time":"2026-03-13T11:57:12.051Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Changed active page"}
+{"level":30,"time":"2026-03-13T11:57:12.057Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-03-13T11:57:12.080Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Removed page=52585dbd-0d75-48cb-a1ac-a4788f61fdff from context=0e136a46-d1e1-4ca9-8d33-436ca37d0420 page stack"}
+{"level":30,"time":"2026-03-13T11:57:12.083Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-03-13T11:57:12.094Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T11:57:12.094Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-13T11:57:12.821Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2026-03-13T11:57:12.877Z","pid":1339622,"hostname":"CDM-14182.certi.org","msg":"End of node method closeAllBrowsers"}

@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+venv-qax/
+
+# Node
+node_modules/
+
+# Playwright browsers
+.playwright/
